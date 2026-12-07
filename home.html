@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carbonova - Energy Solutions</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        a {
+            transition: all 0.4s ease;
+        }
+
+        nav a {
+            position: relative;
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background-color: gold;
+            left: 0;
+            bottom: -8px;
+            transition: width 0.4s ease;
+        }
+
+        nav a:hover {
+            color: gold !important;
+            transform: translateY(-4px);
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        .logo {
+            transition: transform 0.4s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.08);
+            color: gold !important;
+        }
+
+        .hero-content {
+            animation: slideIn 1.2s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-60px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .explore-btn {
+            transition: all 0.4s ease;
+        }
+
+        .explore-btn:hover {
+            background-color: white !important;
+            color: black;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .about-section {
+            transition: background-color 0.4s ease;
+        }
+
+        .about-section:hover {
+            background-color: floralwhite;
+        }
+
+        .progress-section {
+            transition: background-color 0.4s ease;
+        }
+
+        .progress-section:hover {
+            background-color: darkolivegreen !important;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                padding: 20px !important;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav div:last-child {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav a {
+                margin-left: 5px !important;
+                font-size: 16px !important;
+            }
+
+            .hero-section {
+                height: 500px !important;
+            }
+
+            .hero-content {
+                margin-left: 25px !important;
+                margin-right: 25px;
+            }
+
+            .hero-content h1 {
+                font-size: 40px !important;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin:0; padding:0; font-family:Arial,sans-serif; color:black; background-color:whitesmoke;">
+
+<header style="background-color:black; padding:20px 60px;">
+    <nav style="display:flex; justify-content:space-between; align-items:center;">
+        <div class="logo" style="color:white; font-size:30px; font-weight:bold;">
+            CARBONOVA
+        </div>
+
+        <div style="display:flex; align-items:center;">
+            <a href="home.html" style="color:gold; text-decoration:none; font-size:20px; margin-left:30px;">Home</a>
+            <a href="about.html" style="color:white; text-decoration:none; font-size:20px; margin-left:30px;">About Us</a>
+            <a href="product.html" style="color:white; text-decoration:none; font-size:20px; margin-left:30px;">Products</a>
+            <a href="service.html" style="color:white; text-decoration:none; font-size:20px; margin-left:30px;">Services</a>
+            <a href="contact.html" style="color:white; text-decoration:none; font-size:20px; margin-left:30px;">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<section class="hero-section" style="height:600px; background-image:linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&q=85'); background-size:cover; background-position:center; display:flex; align-items:center;">
+
+    <div class="hero-content" style="color:white; max-width:700px; margin-left:80px;">
+
+        <p style="font-size:20px; letter-spacing:3px; margin:0 0 20px 0;">
+            POWERING THE FUTURE
+        </p>
+
+        <h1 style="font-size:60px; line-height:1.1; margin:0 0 20px 0;">
+            Energy That <br>
+            <span style="color:gold;">Moves Industry</span>
+        </h1>
+
+        <p style="font-size:20px; line-height:1.6; margin:0 0 30px 0;">
+            Carbonova provides reliable carbon and energy solutions designed to support industries and build a stronger future.
+        </p>
+
+        <a class="explore-btn" href="product.html" style="display:inline-block; background-color:gold; color:black; padding:15px 30px; text-decoration:none; font-weight:bold; border-radius:5px;">
+            Explore Our Solutions
+        </a>
+
+    </div>
+</section>
+
+<section class="about-section" style="background-color:white; padding:80px 20px; text-align:center;">
+
+    <div style="max-width:850px; margin:auto;">
+
+        <h2 style="font-size:40px; margin:0 0 30px 0;">
+            About Carbonova
+        </h2>
+
+        <p style="font-size:20px; line-height:1.7; margin:0 0 20px 0;">
+            Carbonova is an energy and industrial solutions company focused on providing quality products and reliable services. We work to support businesses with efficient and dependable energy solutions.
+        </p>
+
+        <p style="font-size:20px; line-height:1.7; margin:0;">
+            Our goal is to combine innovation, quality and responsible practices to create better solutions for industries and communities.
+        </p>
+
+    </div>
+</section>
+
+<section class="progress-section" style="background-color:darkslategray; color:white; text-align:center; padding:70px 20px;">
+
+    <h2 style="font-size:40px; margin:0 0 20px 0;">
+        Powering Progress. Building Tomorrow.
+    </h2>
+
+    <p style="max-width:700px; margin:auto; font-size:20px; line-height:1.6;">
+        At Carbonova, we believe energy is more than a resource. It is the foundation of industrial growth, innovation and progress.
+    </p>
+
+</section>
+
+<footer style="background-color:black; color:white; text-align:center; padding:20px;">
+
+    <p style="margin:0; font-size:20px;">
+        © 2026 Carbonova. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
